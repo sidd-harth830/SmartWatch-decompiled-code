@@ -1,0 +1,7 @@
+package titan.core.products.reflex_3;
+
+/* JADX INFO: loaded from: classes7.dex */
+public final class R3SupportedFeaturesCommandKt {
+    private static final byte commandId = 2;
+    private static final byte keyId = 2;
+}
